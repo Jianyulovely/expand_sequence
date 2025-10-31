@@ -1,9 +1,2 @@
-/AARS_K562.tsv
-/AARS_K562_11539.tsv
-/analyze_fastq.py
-/debug_analysis.py
-/output.tsv
-/SRR4422008_1.fastq
-/SRR4422008_2.fastq
-/SRR4422008_3.fastq
-/__pycache__
+*.fastq
+*.tsv
